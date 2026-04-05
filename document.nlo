@@ -1,0 +1,97 @@
+\nomenclatureentry{a$\bar{\ }$@[{$\bar{\ }$}]\begingroup Average value operator\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{a$\dot{\ }$@[{$\dot{\ }$}]\begingroup Time derivative operator\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{a$\vec{\ }$@[{$\vec{\ }$}]\begingroup Vector operator\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{a$g$@[{$g$}]\begingroup Gravitational acceleration $[m.s^{-2}]$\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{a$\lambda$@[{$\lambda$}]\begingroup Distance of observation from UAV to target $[m]$\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{a$\rho$@[{$\rho$}]\begingroup Orbit radius of the tangent method $[m]$\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{a$R_{Earth}$@[{$R_{Earth}$}]\begingroup Earth radius $[m]$\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{a$ \mathcal{R}_{uav} = (O_{uav}, \vec{i}_{uav}, \vec{j}_{uav}, \vec{k}_{uav} ) $@[{$ \mathcal{R}_{uav} = (O_{uav}, \vec{i}_{uav}, \vec{j}_{uav}, \vec{k}_{uav} ) $}]\begingroup The vector-fixed frame\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{a$ \mathcal{R}_{Galilean} = (O, \vec{i}, \vec{j}, \vec{k} ) $@[{$ \mathcal{R}_{Galilean} = (O, \vec{i}, \vec{j}, \vec{k} ) $}]\begingroup The reference frame\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{a$ \mathcal{U} $@[{$ \mathcal{U} $}]\begingroup The control command space\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{a$ \mathcal{Q} $@[{$ \mathcal{Q} $}]\begingroup The state space, a $\mathcal{C}^{\infty}$--manifold of dimension $n$\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{a$ n $@[{$ n $}]\begingroup The state dimension\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{a$f (\cdot, \cdot)$@[{$f (\cdot, \cdot)$}]\begingroup The dynamical system's function\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{a$ \vec{V}_{uav} $@[{$ \vec{V}_{uav} $}]\begingroup The UAV speed in $ \mathcal{R}_{Galilean} $\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{a$ \vec{V}_{\omega} $@[{$ \vec{V}_{\omega} $}]\begingroup The wind speed in $ \mathcal{R}_{Galilean} $\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{a$ \left[ \begin{array}{ccc} x & y & z \end{array} \right] $@[{$ \left[ \begin{array}{ccc} x & y & z \end{array} \right] $}]\begingroup The UAV position in $ \mathcal{R}_{Galilean} $ $[m,m,m]$\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{a$ \left[ \begin{array}{ccc} lat & lon & z \end{array} \right] $@[{$ \left[ \begin{array}{ccc} lat & lon & z \end{array} \right] $}]\begingroup The UAV position in WGS84 $ [rad, rad, m] $\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{a$ \psi \in [0, 2 \pi] $@[{$ \psi \in [0, 2 \pi] $}]\begingroup The course heading of the drone $[rad]$\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{a$ \theta \in [-\frac{\pi}{2} , \frac{\pi}{2}] $@[{$ \theta \in [-\frac{\pi}{2} , \frac{\pi}{2}] $}]\begingroup The pitch angle of the drone $[rad]$\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{a$ \phi \in [-\pi , \pi]$@[{$ \phi \in [-\pi , \pi]$}]\begingroup The roll angle of the drone $[rad]$\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{a$ u $@[{$ u $}]\begingroup The control command in $ \mathcal{U} $\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{a$SO_3 (\mathbb{R})$@[{$SO_3 (\mathbb{R})$}]\begingroup The vector space composed of antisymmetric matrices\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{a$so_3 (\mathbb{R})$@[{$so_3 (\mathbb{R})$}]\begingroup The Lie algebra of $SO_3 (\mathbb{R})$\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{a$\zeta$@[{$\zeta$}]\begingroup Elevation of observation angle $[rad]$\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aA$/$C@[{A$/$C}]\begingroup Commercial Aircraft\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aA-IGS@[{A-IGS}]\begingroup Adaptive-Increased Glide/Slope\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aACARS@[{ACARS}]\begingroup Aircraft Communication Addressing and Reporting System\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aAFCS@[{AFCS}]\begingroup Automatic Flight Control System\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aAOF@[{AOF}]\begingroup Airport Operation Functions\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aAOC@[{AOC}]\begingroup Airline Operations Center\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aAPC@[{APC}]\begingroup AutoPilot Computer\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aASAS@[{ASAS}]\begingroup Airborne Separation Assistance Systems\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aATC@[{ATC}]\begingroup Air Traffic Control\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aATSU@[{ATSU}]\begingroup Air Traffic Services Unit\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aBU@[{BU}]\begingroup Business Unit\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aCDA@[{CDA}]\begingroup Continuous Descent Approach\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aCNS@[{CNS}]\begingroup Communication, Navigation, Surveillance\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aCPDLC@[{CPDLC}]\begingroup Controller Pilot DataLink Communication\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aDCDU@[{DCDU}]\begingroup Data-link Control and Display Unit\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aDCP@[{DCP}]\begingroup Display Control Panels\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aDCS@[{DCS}]\begingroup Datalink Communication System\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aDEM@[{DEM}]\begingroup Digital Elevation Model\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aENU@[{ENU}]\begingroup East, North, Up local tangent frame\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aEOIR@[{EOIR}]\begingroup Electro-Optical InfraRed\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aETA@[{ETA}]\begingroup Estimated Time of Arrival\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aFANS@[{FANS}]\begingroup The Future Air Navigation System\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aFCU@[{FCU}]\begingroup Flight Control Unit\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aFIM@[{FIM}]\begingroup Flight Interval Management\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aFMC@[{FMC}]\begingroup Flight Management Computer\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aFMS@[{FMS}]\begingroup Flight Management System\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aFPA@[{FPA}]\begingroup Flight Path Angle\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aFPS@[{FPS}]\begingroup Frames Per Second\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aFWS@[{FWS}]\begingroup Flight Warning System\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aGBU@[{GBU}]\begingroup Global Business Unit\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aGE@[{GE}]\begingroup General Electric\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aGO@[{GO}]\begingroup Ground Operator\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aGPS@[{GPS}]\begingroup Global Positionning Satellites\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aHALE@[{HALE}]\begingroup High Altitude Long Endurance\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aHMI@[{HMI}]\begingroup Human Machine Interface\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aICAO@[{ICAO}]\begingroup International Civil Aviation Organization\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aIFE@[{IFE}]\begingroup In Flight Entertainment\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aIRS@[{IRS}]\begingroup Inertial Reference System\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aKCCU@[{KCCU}]\begingroup Keyboard \& Cursor Control Unit\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aKML@[{KML}]\begingroup Keyhole Markup Language\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aMALE@[{MALE}]\begingroup Medium Altitude Long Endurance\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aMASPS@[{MASPS}]\begingroup Minimum Aviation Systems Performance Standards\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aMBC@[{MBC}]\begingroup Management-By-Consent\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aMBE@[{MBE}]\begingroup Management-By-Exception\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aMCDP@[{MCDP}]\begingroup Multi-Criteria Departure Procedure\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aMCDU@[{MCDU}]\begingroup Multi Control Display Unit\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aMDP@[{MDP}]\begingroup Markov Decision Process\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aMFCC@[{MFCC}]\begingroup Missions and Functions Center of Competences\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aMUAV@[{MUAV}]\begingroup Mini UAV\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aNATO@[{NATO}]\begingroup North Atlantic Treaty Organization\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aND@[{ND}]\begingroup Navigation Display\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aOMS@[{OMS}]\begingroup Onboard Maintenance System\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aPBN@[{PBN}]\begingroup Performance-Based Navigation\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aPFD@[{PFD}]\begingroup Primary Flight Display\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aRMS@[{RMS}]\begingroup Radio Management System\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aRNP@[{RNP}]\begingroup Required Navigation Performance\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aRTA@[{RTA}]\begingroup Required Time of Arrival\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aSAR@[{SAR}]\begingroup Synthetic Aperture Radar\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aSARP@[{SARP}]\begingroup Standards And Recommended Practices\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aSEAD@[{SEAD}]\begingroup Suppression of Enemy Air Defenses\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aSESAR@[{SESAR}]\begingroup Single European Sky for ATM Research\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aSTANAG@[{STANAG}]\begingroup STANdardization AGreement\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aTAWS@[{TAWS}]\begingroup Terrain Awareness Warning System\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aTKE@[{TKE}]\begingroup TracK Error\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aTUAV@[{TUAV}]\begingroup Tactical UAV\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aUAS@[{UAS}]\begingroup Unmanned Aerial Systems\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aUAV@[{UAV}]\begingroup Unmanned Aerial Vehicle\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aUCAV@[{UCAV}]\begingroup Unmanned Combat Aerial Vehicle\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aVHF@[{VHF}]\begingroup Very High Frequencies\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aVTOL@[{VTOL}]\begingroup Vertical Take-Off and Landing\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aWGS84@[{WGS84}]\begingroup World Geodetic System 1984\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aWIMS@[{WIMS}]\begingroup Weather Information Management System\nomeqref {A.0}|nompageref}{10}
+\nomenclatureentry{aXTK@[{XTK}]\begingroup cross ("X") TracK error\nomeqref {A.0}|nompageref}{10}

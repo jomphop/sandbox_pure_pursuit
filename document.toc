@@ -1,0 +1,32 @@
+\babel@toc {english}{}\relax 
+\contentsline {chapter}{Acknowledgements}{iv}{chapter*.2}%
+\contentsline {chapter}{Abstract}{v}{chapter*.3}%
+\contentsline {chapter}{Table of Contents}{vii}{section*.4}%
+\contentsline {chapter}{\numberline {1}Introduction}{1}{chapter.1}%
+\contentsline {chapter}{\numberline {2}Example}{3}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Figures \& Tables}{3}{section.2.1}%
+\contentsline {section}{Figures \& Tables}{3}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Figures}{3}{subsection.2.1.1}%
+\contentsline {subsection}{Figures}{3}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.1.2}Tables}{3}{subsection.2.1.2}%
+\contentsline {subsection}{Tables}{3}{subsection.2.1.2}%
+\contentsline {section}{\numberline {2.2}Lists \& Enumerations}{4}{section.2.2}%
+\contentsline {section}{Lists \& Enumerations}{4}{section.2.2}%
+\contentsline {section}{\numberline {2.3}References}{4}{section.2.3}%
+\contentsline {section}{References}{4}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}Reference to an object}{4}{subsection.2.3.1}%
+\contentsline {subsection}{Reference to an object}{4}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}Reference to the bibliography}{4}{subsection.2.3.2}%
+\contentsline {subsection}{Reference to the bibliography}{4}{subsection.2.3.2}%
+\contentsline {subsection}{\numberline {2.3.3}Reference to an URL}{4}{subsection.2.3.3}%
+\contentsline {subsection}{Reference to an URL}{4}{subsection.2.3.3}%
+\contentsline {subsection}{\numberline {2.3.4}Reference to a footnote}{4}{subsection.2.3.4}%
+\contentsline {subsection}{Reference to a footnote}{4}{subsection.2.3.4}%
+\contentsline {section}{\numberline {2.4}Maths}{4}{section.2.4}%
+\contentsline {section}{Maths}{4}{section.2.4}%
+\contentsline {chapter}{\numberline {3}Conclusion \& Perspectives}{5}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Conclusion}{5}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Perspectives}{5}{section.3.2}%
+\contentsline {chapter}{\numberline {A}Appendice}{7}{appendix.A}%
+\contentsline {chapter}{List of Figures}{8}{appendix.A}%
+\contentsline {chapter}{List of Tables}{9}{appendix*.6}%

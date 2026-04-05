@@ -1,0 +1,209 @@
+%==================================================================
+%   example.tex
+%
+%   (c) NAVYA
+%
+%==================================================================
+
+
+%——————————————————————————————————————————————————————————————————
+%   CHAPTER: EXAMPLE
+%——————————————————————————————————————————————————————————————————
+\newpage
+\cleardoublepage
+\chapter{Example}
+% \addcontentsline{toc}{chapter}{Example}
+\label{chap:example}
+
+
+This chapter provides some useful examples for \LaTeX \ beginners.
+
+
+%——————————————————————————————————————————————————————————————————
+%   FIGURES & TABLES
+%——————————————————————————————————————————————————————————————————
+\section{Figures \& Tables}
+\addcontentsline{toc}{section}{Figures \& Tables}
+\label{chap:example:sec:figures_and_tables}
+
+
+\subsection{Figures}
+\addcontentsline{toc}{subsection}{Figures}
+\label{chap:example:sec:figures_and_tables:sub:figures}
+
+
+\begin{figure}[!htbp]
+    \begin{center}
+        \includegraphics[width=6cm]{./content/example/figures/EastNorthUp_WGS84.png}
+        \caption{Local tangent frame East, North, Up (\textit{source: \href{https://en.wikipedia.org/wiki/Axes_conventions}{Wikipedia, Conventions ground reference frames}})}
+        \label{fig:EastNorthUp_WGS84}
+    \end{center}
+\end{figure}
+
+
+\subsection{Tables}
+\addcontentsline{toc}{subsection}{Tables}
+\label{chap:example:sec:figures_and_tables:sub:tables}
+
+The table~\ref{tab:countries} shows you how to create a table.
+
+\begin{table}[!htbp]
+    \begin{center}
+        \begin{tabular}{lc}
+            \textbf{Country}    & \textbf{City} \\
+            \hline
+            France              &   Paris \\
+            Germany             &   Berlin \\
+            Spain               &   Madrid \\
+            Italy               &   Roma \\
+            \hline
+        \end{tabular}
+        \caption{A wonderful table.}
+        \label{tab:countries}
+    \end{center}
+\end{table}
+
+
+%——————————————————————————————————————————————————————————————————
+%   LISTS & ENUMERATIONS
+%——————————————————————————————————————————————————————————————————
+\section{Lists \& Enumerations}
+\addcontentsline{toc}{section}{Lists \& Enumerations}
+\label{chap:example:sec:lists_and_enumerations}
+
+
+This is a \textit{"bullet point"} list:
+\begin{itemize}
+    \item Item $1$
+    \item Item $2$
+    \item \dots
+\end{itemize}
+
+This is a \textit{"bullet point"} list with no item separation:
+\begin{itemize}[noitemsep]
+    \item Item $1$
+    \item Item $2$
+    \item \dots
+\end{itemize}
+
+This is an enumeration:
+\begin{enumerate}
+    \item Item $1$
+    \item Item $2$
+    \item \dots
+\end{enumerate}
+
+
+
+
+%——————————————————————————————————————————————————————————————————
+%   REFERENCES
+%——————————————————————————————————————————————————————————————————
+\section{References}
+\addcontentsline{toc}{section}{References}
+\label{chap:example:sec:references}
+
+
+%——————————————————————————————————————————————————————————————————
+%   REFERENCE TO AN OBJECT
+%——————————————————————————————————————————————————————————————————
+\subsection{Reference to an object}
+\addcontentsline{toc}{subsection}{Reference to an object}
+\label{chap:example:sec:references:sub:object}
+
+To reference an object in the document you have to add a label to it: $\backslash label\{my\_lable\}$. Then, you can refer to this object using: $\backslash ref\{my\_label\}$.
+
+
+%——————————————————————————————————————————————————————————————————
+%   REFERENCE TO THE BIBLIO
+%——————————————————————————————————————————————————————————————————
+\subsection{Reference to the bibliography}
+\addcontentsline{toc}{subsection}{Reference to the bibliography}
+\label{chap:example:sec:references:sub:biblio}
+
+You can cite a source in your bibliography using: $\backslash cite\{source\}$. Check the \texttt{bibliography.bib} file to discover how to create a bibliography.
+
+
+%——————————————————————————————————————————————————————————————————
+%   REFERENCE TO AN URL
+%——————————————————————————————————————————————————————————————————
+\subsection{Reference to an URL}
+\addcontentsline{toc}{subsection}{Reference to an URL}
+\label{chap:example:sec:references:sub:url}
+
+To refer to an URL, you can do:
+$\backslash href\{https://www.google.com\}\{Google\}$
+
+
+%——————————————————————————————————————————————————————————————————
+%   REFERENCE TO A FOOTNOTE
+%——————————————————————————————————————————————————————————————————
+\subsection{Reference to a footnote}
+\addcontentsline{toc}{subsection}{Reference to a footnote}
+\label{chap:example:sec:references:sub:footnote}
+
+You can add a footnote as following: $\backslash footnote\{\}$
+
+
+%——————————————————————————————————————————————————————————————————
+%   MATHS
+%——————————————————————————————————————————————————————————————————
+\section{Maths}
+\addcontentsline{toc}{section}{Maths}
+\label{chap:example:sec:maths}
+
+
+As we assumed that the drone has a constant altitude $z$ and speed $ \vec{V}_{A} $ and that there is no wind, the Dubins' kinematic model is relevant:
+
+\begin{align*}
+    \left\{
+    \begin{array}{cl}
+        \dot{x} 		&= \left\| \vec{V}_{A} \right\|_2 \cos \psi\\
+        \dot{y} 		&= \left\| \vec{V}_{A} \right\|_2 \sin \psi\\
+        \dot{\psi} 		&= u
+    \end{array}
+    \right.
+\end{align*}
+
+where $(x, y) \in \mathbb{R}^2 $ is the vehicle position in the reference frame $\mathcal{R}_{Galilean}$, $\psi \in [0, 2 \pi[ $ is the heading course of the vehicle in $\mathcal{R}_{Galilean}$ and  $u \in \mathcal{U} $ is the control command.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
